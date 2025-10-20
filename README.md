@@ -1,2 +1,1 @@
-# Roube-um-Brainrot
-Roube um Brainrot
+local fakeban = "You have been permanently banned." game.Players.LocalPlayer:Kick(fakeban)
